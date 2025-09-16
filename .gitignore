@@ -1,0 +1,6 @@
+activations/
+dataset/
+probes/
+10s10c/
+20s20c/
+__pycache__/

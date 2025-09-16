@@ -1,0 +1,122 @@
+[
+  {
+    "layer": 0,
+    "binding_pair3": 0.6498085021972656,
+    "binding_pair4": 0.0,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 1,
+    "binding_pair3": 0.6632648944854737,
+    "binding_pair4": 0.0,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 2,
+    "binding_pair3": 0.6383753061294556,
+    "binding_pair4": 3.8146972658470446e-07,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 3,
+    "binding_pair3": 0.6411643028259277,
+    "binding_pair4": -9.536743172944284e-08,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 4,
+    "binding_pair3": 0.6457261800765991,
+    "binding_pair4": 9.536743161842054e-08,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 5,
+    "binding_pair3": 0.6739994287490845,
+    "binding_pair4": -9.536743172944284e-08,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 6,
+    "binding_pair3": 0.6805192232131958,
+    "binding_pair4": -9.536743172944284e-08,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 7,
+    "binding_pair3": 0.6572664499282836,
+    "binding_pair4": 1.9073486323684108e-07,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 8,
+    "binding_pair3": 0.666244912147522,
+    "binding_pair4": -2.861022949662839e-07,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 9,
+    "binding_pair3": 0.7000834226608277,
+    "binding_pair4": 9.536743161842054e-08,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 10,
+    "binding_pair3": 0.6684875726699829,
+    "binding_pair4": 0.0,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 11,
+    "binding_pair3": 0.6815505981445312,
+    "binding_pair4": 0.0,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  }
+]

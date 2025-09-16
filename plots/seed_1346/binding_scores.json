@@ -1,0 +1,122 @@
+[
+  {
+    "layer": 0,
+    "binding_pair3": 0.6599334716796875,
+    "binding_pair4": 1.9073486323684108e-07,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 1,
+    "binding_pair3": 0.625848937034607,
+    "binding_pair4": -9.536743172944284e-08,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 2,
+    "binding_pair3": 0.6369871854782104,
+    "binding_pair4": -9.536743172944284e-08,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 3,
+    "binding_pair3": 0.6621656894683838,
+    "binding_pair4": -1.9073486323684108e-07,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 4,
+    "binding_pair3": 0.6433608293533325,
+    "binding_pair4": 9.536743161842054e-08,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 5,
+    "binding_pair3": 0.6453765869140625,
+    "binding_pair4": 0.0,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 6,
+    "binding_pair3": 0.6631083965301514,
+    "binding_pair4": -1.9073486323684108e-07,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 7,
+    "binding_pair3": 0.659279751777649,
+    "binding_pair4": 0.0,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 8,
+    "binding_pair3": 0.6548482656478882,
+    "binding_pair4": 0.0,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 9,
+    "binding_pair3": 0.689360499382019,
+    "binding_pair4": 0.0,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 10,
+    "binding_pair3": 0.678565263748169,
+    "binding_pair4": 9.536743161842054e-08,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  },
+  {
+    "layer": 11,
+    "binding_pair3": 0.6717753887176514,
+    "binding_pair4": -1.9073486323684108e-07,
+    "rank_color": 5,
+    "rank_shape": 5,
+    "rank_union": 10,
+    "rank_pair3": 10,
+    "rank_pair4": 10
+  }
+]
